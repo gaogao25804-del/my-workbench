@@ -1,0 +1,600 @@
+{
+ "date": "2026-11-29",
+ "updated": "2026-11-29 10:20",
+ "stats": {
+  "抖音": 50,
+  "快手": 49,
+  "头条": 50,
+  "B站": 50,
+  "百度": 51,
+  "知乎": 30,
+  "微博": 30,
+  "虎扑": 20,
+  "V2EX": 30,
+  "贴吧": 30,
+  "酷安": 17,
+  "掘金": 30,
+  "少数派": 10,
+  "IT之家": 22,
+  "澎湃": 20,
+  "凤凰": 12,
+  "参考": 30,
+  "早报": 30,
+  "见闻": 30,
+  "财联社": 30,
+  "雪球": 8,
+  "格隆汇": 15,
+  "豆瓣": 20,
+  "HN": 30,
+  "GitHub": 30,
+  "PH": 30,
+  "DEV": 30,
+  "SO": 30,
+  "Lobsters": 25,
+  "TC": 20,
+  "Verge": 10,
+  "Ars": 20,
+  "WIRED": 30,
+  "ZDNET": 25,
+  "Krebs on Security": 10,
+  "NPR": 10,
+  "CNBC": 30,
+  "TASS 塔斯社": 30,
+  "Yahoo! Japan": 8,
+  "Nature": 30,
+  "New Scientist": 10,
+  "Phys.org": 30,
+  "Quanta": 5,
+  "NASA": 10,
+  "Steam": 30
+ },
+ "picks": [
+  {
+   "title": "目前来看这折痕控制还不是很理想，这鸿沟，跟kfc们吹的差远了，不知道他们是怎么找角度拍的，不得不说拍照技术这块确实牛。[受虐滑稽]#iPhone18ProMax# #华为MateX8# #小米18Fold#",
+   "source": "酷安",
+   "kind": "新品",
+   "score": 10,
+   "hooks": [
+    "钱"
+   ],
+   "url": "https://www.coolapk.com/feed/75298075",
+   "from": ""
+  },
+  {
+   "title": "iPhone Duo 内屏开裂售后政策调整，苹果优先维修而非整机换新",
+   "source": "IT之家",
+   "kind": "新品",
+   "score": 8,
+   "hooks": [
+    "冲突"
+   ],
+   "url": "https://www.ithome.com/1/034/042.htm",
+   "from": ""
+  },
+  {
+   "title": "韩国女主播直播突遇意外，手中苹果 iPhone Duo 刚展开就当场爆屏",
+   "source": "IT之家",
+   "kind": "新品",
+   "score": 5,
+   "hooks": [],
+   "url": "https://www.ithome.com/1/034/040.htm",
+   "from": ""
+  },
+  {
+   "title": "华为星芒刘赫回应 OSTA O1 Pro 首销 3 天激活量约 4700 台：呵呵，不予置评",
+   "source": "IT之家",
+   "kind": "新品",
+   "score": 5,
+   "hooks": [],
+   "url": "https://www.ithome.com/1/034/026.htm",
+   "from": ""
+  },
+  {
+   "title": "iPhone Duo vs Samsung Galaxy Z Fold 8: Here’s what each phone does better",
+   "source": "9to5Mac",
+   "kind": "新品",
+   "score": 5,
+   "hooks": [],
+   "url": "https://9to5mac.com/2026/11/28/iphone-duo-vs-samsung-z-fold-8-comparison-which-is-better/",
+   "from": ""
+  },
+  {
+   "title": "我超威，你们的嘴这么严的吗，以前总听说苹果有多么多么流畅，再加上销量高得离谱。想着高低搞一台尝尝咸淡，今天总算收到一台，一手就感觉不对劲，设置里划拉卡卡的，抖音划拉几下评论区也卡卡的，包括现在酷安划拉信息流也卡卡，就像那种安卓抖音刷久了突然变得卡卡的感觉，这真的是一张刷新率120hz的屏幕吗[捂脸]，一下对苹果去魅了。当然除了这些，也有好的点，就是震动做得真棒包括，扬声器也很不错，玻璃是真好看啊哪里都是玻璃，不像x300u那么割裂自己的软件都没适配，打算再用几天看看。 #vivoX300Ultra# #小米18ProMax# #华为Mate90ProMax#",
+   "source": "酷安",
+   "kind": "新品",
+   "score": 5,
+   "hooks": [
+    "量",
+    "冲突"
+   ],
+   "url": "https://www.coolapk.com/feed/75311192",
+   "from": ""
+  },
+  {
+   "title": "雷军回应初代小米用户催更 18 标准版：非常感动，仿佛回到了 15 年前小米手机刚刚发布",
+   "source": "IT之家",
+   "kind": "新品",
+   "score": 3,
+   "hooks": [],
+   "url": "https://www.ithome.com/1/034/017.htm",
+   "from": ""
+  },
+  {
+   "title": "荣耀 X90 Pro Max 手机三证齐全，消息称下个月发布",
+   "source": "IT之家",
+   "kind": "新品",
+   "score": 3,
+   "hooks": [
+    "爆料"
+   ],
+   "url": "https://www.ithome.com/1/034/008.htm",
+   "from": ""
+  },
+  {
+   "title": "轻轻薄薄：荣耀 Life 自带线充电宝 148 → 108 元，支持 iPhone Air 满速充电",
+   "source": "IT之家",
+   "kind": "新品",
+   "score": 3,
+   "hooks": [
+    "钱"
+   ],
+   "url": "https://www.ithome.com/1/034/005.htm",
+   "from": ""
+  },
+  {
+   "title": "都说这手机8e6翻车，防窥屏不行",
+   "source": "酷安",
+   "kind": "新品",
+   "score": 3,
+   "hooks": [
+    "冲突"
+   ],
+   "url": "https://www.coolapk.com/feed/75313345",
+   "from": ""
+  },
+  {
+   "title": "开源鸿蒙发布具身智能操作系统RoboOH 2.0",
+   "source": "见闻",
+   "kind": "新品",
+   "score": 3,
+   "hooks": [],
+   "url": "https://wallstreetcn.com/livenews/3207352",
+   "from": ""
+  },
+  {
+   "title": "微信鸿蒙版 App 获 8.0.24.37 尝鲜升级，多人通话接入 Call Service Kit（通话服务）",
+   "source": "IT之家",
+   "kind": "新品",
+   "score": 0,
+   "hooks": [],
+   "url": "https://www.ithome.com/1/034/063.htm",
+   "from": ""
+  },
+  {
+   "title": "金山办公陈旺：WPS 鸿蒙移动端安装量达 8219 万，PC 及平板端安装量达 600 万",
+   "source": "IT之家",
+   "kind": "新品",
+   "score": 0,
+   "hooks": [],
+   "url": "https://www.ithome.com/1/034/059.htm",
+   "from": ""
+  },
+  {
+   "title": "三星自研人形机器人将于 CES 2027 首秀，主打“进厂打工”能力",
+   "source": "IT之家",
+   "kind": "新品",
+   "score": 0,
+   "hooks": [],
+   "url": "https://www.ithome.com/1/034/056.htm",
+   "from": ""
+  },
+  {
+   "title": "上万站点落地：华为真 5G 微波回传方案获 2026 年非洲科技节“年度最佳联接解决方案”奖",
+   "source": "IT之家",
+   "kind": "新品",
+   "score": 0,
+   "hooks": [
+    "反差"
+   ],
+   "url": "https://www.ithome.com/1/034/045.htm",
+   "from": ""
+  },
+  {
+   "title": "华为 MateBook 鸿蒙电脑获 HarmonyOS 7.0.0.130 升级，新增远程 PC 功能",
+   "source": "IT之家",
+   "kind": "新品",
+   "score": 0,
+   "hooks": [],
+   "url": "https://www.ithome.com/1/034/030.htm",
+   "from": ""
+  },
+  {
+   "title": "韩国总理韩成淑敦促三星、SK 海力士扩大招聘，提供更多实习与实操机会",
+   "source": "IT之家",
+   "kind": "新品",
+   "score": 0,
+   "hooks": [],
+   "url": "https://www.ithome.com/1/034/020.htm",
+   "from": ""
+  },
+  {
+   "title": "华为 MateBook Fold S 获鸿蒙 HarmonyOS 7.0.0.109SP29 升级，支持运行 Linux 环境等",
+   "source": "IT之家",
+   "kind": "新品",
+   "score": 0,
+   "hooks": [],
+   "url": "https://www.ithome.com/1/034/014.htm",
+   "from": ""
+  },
+  {
+   "title": "小米武汉科技园开园：雷军现身，与嘉宾一起喝小米粥",
+   "source": "IT之家",
+   "kind": "新品",
+   "score": 0,
+   "hooks": [],
+   "url": "https://www.ithome.com/1/034/000.htm",
+   "from": ""
+  },
+  {
+   "title": "阿维塔 T09 中国首秀，这是一辆可以在四座和六座之间切换的旗舰 SUV丨广州车展",
+   "source": "爱范儿",
+   "kind": "新品",
+   "score": 0,
+   "hooks": [],
+   "url": "https://www.ifanr.com/1695875?utm_source=rss&utm_medium=rss&utm_campaign",
+   "from": ""
+  },
+  {
+   "title": "Telegram issues security warning to iPhone users running older iOS versions",
+   "source": "9to5Mac",
+   "kind": "新品",
+   "score": 0,
+   "hooks": [],
+   "url": "https://9to5mac.com/2026/11/28/telegram-issues-security-warning-to-iphone-users-running-older-ios-versions/",
+   "from": ""
+  },
+  {
+   "title": "Here are the best Black Friday iPad deals",
+   "source": "9to5Mac",
+   "kind": "新品",
+   "score": 0,
+   "hooks": [],
+   "url": "https://9to5mac.com/2026/11/27/here-are-the-best-black-friday-ipad-deals/",
+   "from": ""
+  },
+  {
+   "title": "Three new iPhones will launch early next year, here’s what’s coming",
+   "source": "9to5Mac",
+   "kind": "新品",
+   "score": 0,
+   "hooks": [],
+   "url": "https://9to5mac.com/2026/11/27/three-new-iphones-will-launch-early-next-year-heres-whats-coming/",
+   "from": ""
+  },
+  {
+   "title": "iOS 28 to ‘revamp’ iPhone notifications, per report",
+   "source": "9to5Mac",
+   "kind": "新品",
+   "score": 0,
+   "hooks": [],
+   "url": "https://9to5mac.com/2026/11/26/ios-28-to-revamp-iphone-notifications-per-report/",
+   "from": ""
+  },
+  {
+   "title": "Sketchy suggestion of ceramic iPhone 20 Pro",
+   "source": "9to5Mac",
+   "kind": "新品",
+   "score": 0,
+   "hooks": [],
+   "url": "https://9to5mac.com/2026/11/26/sketchy-suggestion-of-ceramic-iphone-20-pro/",
+   "from": ""
+  },
+  {
+   "title": "9to5Mac Daily: November 25, 2026 – CarPlay Ultra update, iPad rumors",
+   "source": "9to5Mac",
+   "kind": "新品",
+   "score": 0,
+   "hooks": [],
+   "url": "https://9to5mac.com/2026/11/25/daily-november-25-2026/",
+   "from": ""
+  },
+  {
+   "title": "iOS 27.3 release date: Here’s when new iPhone features are coming",
+   "source": "9to5Mac",
+   "kind": "新品",
+   "score": 0,
+   "hooks": [],
+   "url": "https://9to5mac.com/2026/11/25/ios-27-3-release-date-heres-when-to-expect-new-iphone-features/",
+   "from": ""
+  },
+  {
+   "title": "Apple touts ‘longest battery life ever in an iPhone’ in playful new 18 Pro Max ad",
+   "source": "9to5Mac",
+   "kind": "新品",
+   "score": 0,
+   "hooks": [],
+   "url": "https://9to5mac.com/2026/11/25/apple-touts-longest-battery-life-ever-in-an-iphone-in-playful-new-18-pro-max-ad/",
+   "from": ""
+  },
+  {
+   "title": "Apple has iPads running macOS already, but don’t get too excited",
+   "source": "9to5Mac",
+   "kind": "新品",
+   "score": 0,
+   "hooks": [],
+   "url": "https://9to5mac.com/2026/11/25/apple-has-ipads-running-macos-already-but-dont-get-too-excited/",
+   "from": ""
+  },
+  {
+   "title": "iPhone Handoff: Here’s the latest on carrier availability and pricing",
+   "source": "9to5Mac",
+   "kind": "新品",
+   "score": 0,
+   "hooks": [],
+   "url": "https://9to5mac.com/2026/11/24/iphone-handoff-carriers-support-ios-27/",
+   "from": ""
+  },
+  {
+   "title": "The MacRumors Show: iPhone Air 2 and iPhone 18 Are Coming",
+   "source": "MacRumors",
+   "kind": "新品",
+   "score": 0,
+   "hooks": [],
+   "url": "https://www.macrumors.com/2026/11/27/the-macrumors-show-iphone-air-2-and-18/",
+   "from": ""
+  },
+  {
+   "title": "The 60+ Best Black Friday Accessory Deals on iPhone Chargers, TVs, Headphones, and More",
+   "source": "MacRumors",
+   "kind": "新品",
+   "score": 0,
+   "hooks": [],
+   "url": "https://www.macrumors.com/2026/11/27/60-best-black-friday-accessory-deals/",
+   "from": ""
+  },
+  {
+   "title": "iPhone 18 Production Delay Leaves Apple Little Time Before Launch",
+   "source": "MacRumors",
+   "kind": "新品",
+   "score": 0,
+   "hooks": [],
+   "url": "https://www.macrumors.com/2026/11/27/iphone-18-production-delay/",
+   "from": ""
+  },
+  {
+   "title": "The Best Black Friday iPhone Deals Still Available",
+   "source": "MacRumors",
+   "kind": "新品",
+   "score": 0,
+   "hooks": [],
+   "url": "https://www.macrumors.com/2026/11/27/best-black-friday-iphone-deals-2026/",
+   "from": ""
+  },
+  {
+   "title": "iPhone Share of US Smartphone Market Hits 57% as Rivals Slip",
+   "source": "MacRumors",
+   "kind": "新品",
+   "score": 0,
+   "hooks": [],
+   "url": "https://www.macrumors.com/2026/11/27/iphone-share-us-smartphone-market-rises/",
+   "from": ""
+  },
+  {
+   "title": "iPhone 20 Pro Rumored to Feature 3D-Printed Titanium Frame",
+   "source": "MacRumors",
+   "kind": "新品",
+   "score": 0,
+   "hooks": [],
+   "url": "https://www.macrumors.com/2026/11/27/iphone-20-pro-3d-printed-titanium-frame/",
+   "from": ""
+  },
+  {
+   "title": "绝区零fes嘉年华，全用小米17拍摄感觉还不错",
+   "source": "酷安",
+   "kind": "新品",
+   "score": 0,
+   "hooks": [],
+   "url": "https://www.coolapk.com/feed/75324895",
+   "from": ""
+  },
+  {
+   "title": "又把iPhone拿出来尝试着当主力机",
+   "source": "酷安",
+   "kind": "新品",
+   "score": 0,
+   "hooks": [],
+   "url": "https://www.coolapk.com/feed/75321143",
+   "from": ""
+  },
+  {
+   "title": "之前雷总说他经常用平板办公我还不太信，最近看了他的微博，发现很多条都是用平板发的，现在我信了[呲牙] #HyperOS4# #小米17Max# #小米18#",
+   "source": "酷安",
+   "kind": "新品",
+   "score": 0,
+   "hooks": [
+    "反差"
+   ],
+   "url": "https://www.coolapk.com/feed/75288920",
+   "from": ""
+  },
+  {
+   "title": "建议你们不要开充电启动风扇，或者改变一下习惯，尽量屏幕朝下[doge]我的突然今天出问题了，回想了一下，大概率是睡觉前充电给背面扣毯子上了[doge]可惜了，我的风扇只存活了20天[受虐滑稽]希望下个手机体质会好一些",
+   "source": "酷安",
+   "kind": "新品",
+   "score": 0,
+   "hooks": [],
+   "url": "https://www.coolapk.com/feed/75320754",
+   "from": ""
+  },
+  {
+   "title": "REDMI Turbo6 系列新机入网，标准版未能搭载天玑8600",
+   "source": "酷安",
+   "kind": "新品",
+   "score": 0,
+   "hooks": [],
+   "url": "https://www.coolapk.com/feed/75313956",
+   "from": ""
+  },
+  {
+   "title": "大疆被曝对前员工竞业索赔250万人民币 在家门口装摄像头偷拍",
+   "source": "早报",
+   "kind": "新品",
+   "score": 0,
+   "hooks": [
+    "爆料"
+   ],
+   "url": "https://www.zaochenbao.com/news/china/202611/2986381.html",
+   "from": ""
+  },
+  {
+   "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+   "source": "Verge",
+   "kind": "新品",
+   "score": 0,
+   "hooks": [],
+   "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+   "from": ""
+  },
+  {
+   "title": "You can get a Pixel 11 Pro for what flagship phones used to cost",
+   "source": "Verge",
+   "kind": "新品",
+   "score": 0,
+   "hooks": [],
+   "url": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
+   "from": ""
+  },
+  {
+   "title": "Guilty: Huawei faces steep penalties for stealing T-Mobile, Cisco trade secrets",
+   "source": "Ars",
+   "kind": "新品",
+   "score": 0,
+   "hooks": [],
+   "url": "https://arstechnica.com/tech-policy/2026/11/jury-convicts-huawei-of-stealing-us-trade-secrets-evading-iran-sanctions/",
+   "from": ""
+  },
+  {
+   "title": "I Found the Best Black Friday Deals on Phones (2026): iPhone, Pixel, and Moto Up to 50% Off",
+   "source": "WIRED",
+   "kind": "新品",
+   "score": 0,
+   "hooks": [],
+   "url": "https://www.wired.com/story/best-black-friday-phone-deals-11-28-26/",
+   "from": ""
+  },
+  {
+   "title": "You won’t see a Galaxy Watch 10 until 2028 – here’s why",
+   "source": "ZDNET",
+   "kind": "新品",
+   "score": 0,
+   "hooks": [],
+   "url": "https://www.zdnet.com/tech/samsung-galaxy-watch-10-biannual-release-2028/",
+   "from": ""
+  },
+  {
+   "title": "Pixel Weather’s new feature lets you report your local conditions now",
+   "source": "ZDNET",
+   "kind": "新品",
+   "score": 0,
+   "hooks": [],
+   "url": "https://www.zdnet.com/tech/pixel-weather-feature-local-weather-reports/",
+   "from": ""
+  },
+  {
+   "title": "Google Wallet comes to your iPhone – but without this feature",
+   "source": "ZDNET",
+   "kind": "新品",
+   "score": 0,
+   "hooks": [],
+   "url": "https://www.zdnet.com/tech/google-wallet-iphone-ios-no-tap-to-pay/",
+   "from": ""
+  },
+  {
+   "title": "智能手机进入存量博弈时代",
+   "source": "头条",
+   "kind": "热榜",
+   "score": 0,
+   "hooks": [],
+   "url": "https://so.toutiao.com/search?keyword=%E6%99%BA%E8%83%BD%E6%89%8B%E6%9C%BA%E8%BF%9B%E5%85%A5%E5%AD%98%E9%87%8F%E5%8D%9A%E5%BC%88%E6%97%B6%E4%BB%A3",
+   "from": ""
+  },
+  {
+   "title": "雷军说给小米1签字时非常感动",
+   "source": "微博",
+   "kind": "热榜",
+   "score": 0,
+   "hooks": [],
+   "url": "https://s.weibo.com/weibo?q=%23%E9%9B%B7%E5%86%9B%E8%AF%B4%E7%BB%99%E5%B0%8F%E7%B1%B31%E7%AD%BE%E5%AD%97%E6%97%B6%E9%9D%9E%E5%B8%B8%E6%84%9F%E5%8A%A8%23&t=31&band_rank=27&Refer=top",
+   "from": ""
+  },
+  {
+   "title": "little singapura 19 世纪新加坡背景的 3D 贸易 rpg，全由 gemini 4 carbon 写成",
+   "source": "V2EX",
+   "kind": "热榜",
+   "score": 0,
+   "hooks": [],
+   "url": "https://www.v2ex.com/t/1260651",
+   "from": ""
+  },
+  {
+   "title": "做了个工具，出门后也能用手机接着处理 Codex、Claude Code、DSH 和 Antigravity 的任务",
+   "source": "V2EX",
+   "kind": "热榜",
+   "score": 0,
+   "hooks": [],
+   "url": "https://www.v2ex.com/t/1260649",
+   "from": ""
+  },
+  {
+   "title": "男子被困山洞扔手机发出求救",
+   "source": "贴吧",
+   "kind": "热榜",
+   "score": 0,
+   "hooks": [],
+   "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28370487&amp;topic_name=%E7%94%B7%E5%AD%90%E8%A2%AB%E5%9B%B0%E5%B1%B1%E6%B4%9E%E6%89%94%E6%89%8B%E6%9C%BA%E5%8F%91%E5%87%BA%E6%B1%82%E6%95%91",
+   "from": ""
+  },
+  {
+   "title": "现代 Android 屏幕适配完全指南",
+   "source": "掘金",
+   "kind": "热榜",
+   "score": 0,
+   "hooks": [],
+   "url": "https://juejin.cn/post/7712535963541012490",
+   "from": ""
+  },
+  {
+   "title": "华为前端项目实操搭建指南｜从空白文件夹到可运行后台",
+   "source": "掘金",
+   "kind": "热榜",
+   "score": 0,
+   "hooks": [],
+   "url": "https://juejin.cn/post/7711928081222271016",
+   "from": ""
+  }
+ ],
+ "meme": [
+  "冬装和冷空气一起到货了",
+  "冬天来一口榴莲炒冰夯爆了",
+  "2026年成都混团抽签结果",
+  "拉齐奥2:1都灵",
+  "边伯贤澳门见面会唱了女孩",
+  "国考公共科目笔试今天开考",
+  "独牙200万柯秉中夺冠",
+  "熊出没之探险日记开播9周年",
+  "NBA杯八强对阵名单出炉",
+  "2026绍兴马拉松鸣枪开跑",
+  "Baby Baby你知道吗",
+  "2026仙游马拉松开跑",
+  "星期六是有田曦薇的颜色",
+  "穿成蓝色妖姬去见蔡徐坤",
+  "探索浩瀚宇宙 建设航天强国",
+  "央视曝光网红不锈钢检测液"
+ ],
+ "counts": {
+  "picks": 56,
+  "shootable": 6,
+  "meme": 16,
+  "wechat": 0
+ }
+}
